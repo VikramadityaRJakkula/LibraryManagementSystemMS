@@ -21,3 +21,12 @@ Library Management System for Marina Skies by Vikramaditya Jakkula
 - **EnterBookForm**: Adds new books into `dbo.Books` and previews the updated catalog.
 - **BooksTakenForm**: Queries borrowed books by user name (with an option for active unreturned books only) and issues new books into `dbo.BooksTaken` while decrementing `AvailableCopies` inside a SQL transaction.
 - **ReturnBookForm**: Selects an active borrowed record from `dbo.BooksTaken`, sets `IsReturned = 1`, inserts a row into `dbo.BooksReturned`, and increments `AvailableCopies` in `dbo.Books` inside a SQL transaction.
+
+
+Other Links:
+
+[Vikramaditya Jakkula Youtube](https://www.youtube.com/@VikramadityaJakkula)
+
+[Vikramaditya Jakkula Credly](https://www.credly.com/users/vikramaditya-jakkula/badges/credly)
+
+[Vikramaditya Jakkula Google Books](https://www.google.com/search?udm=36&q=inauthor%3Avikramaditya+jakkula)
